@@ -39,7 +39,7 @@ Lightweight **Spring Boot 3** native starter for **Service-to-Service (S2S) HTTP
     <dependency>
         <groupId>com.github.LiJunbo66</groupId>
         <artifactId>s2s-sign-spring-boot-starter</artifactId>
-        <version>v0.1.1</version>
+        <version>0.1.1</version>
     </dependency>
 </dependencies>
 ```
