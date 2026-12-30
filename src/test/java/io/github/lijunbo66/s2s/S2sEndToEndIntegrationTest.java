@@ -9,6 +9,7 @@ import java.util.UUID;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.boot.autoconfigure.data.redis.RedisAutoConfiguration;
 import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.boot.test.web.client.TestRestTemplate;
 import org.springframework.boot.test.web.server.LocalServerPort;
@@ -190,7 +191,7 @@ class S2sEndToEndIntegrationTest {
         EchoResponse echo(@RequestBody EchoRequest req);
     }
 
-    @SpringBootApplication
+    @SpringBootApplication(exclude = RedisAutoConfiguration.class)
     @EnableS2sClients(basePackageClasses = S2sEndToEndIntegrationTest.class)
     static class TestApp {
 
